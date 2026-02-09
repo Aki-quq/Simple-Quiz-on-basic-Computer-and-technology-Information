@@ -1,0 +1,178 @@
+/* basic reset for all elements */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #ffe1e1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 1rem;
+    font-family: sans-serif;
+}
+
+.container{
+    background-color: white;
+    border-radius: 1rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+    overflow: hidden;
+    position: relative;
+}
+
+.screen {
+    display: none;
+    padding: 2rem;
+    text-align: center;
+}
+
+.screen.active {
+    display: block;
+}
+
+#start-screen h1 {
+    color: rgb(214, 73, 73);
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+}
+#start-screen p {
+    color: #333;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+.quiz-header {
+    margin-bottom: 2rem;
+
+}
+
+#question-text {
+    color: #333;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    line-height: 1.4;
+
+}
+
+.quiz-info{
+    display: flex;
+    justify-content: space-between;
+    color: #666;
+    font-size: 1rem;
+
+    margin-bottom: 10px;
+
+}
+
+.answers-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.answers-btn{
+    background-color: rgb(237, 115, 115);
+    color: #333;
+    border: 2px solid rgb(235, 106, 106);
+    border-radius: 10px;
+    padding: 1rem;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.3s ease;
+}
+
+.answers-btn:hover {
+    background-color: rgb(255, 206, 206);
+    border-color: rgb(207, 95, 95);
+
+}
+
+.answers-btn.correct {
+    background-color: rgb(133, 239, 133);
+    border-color: rgb(106, 235, 106);
+    color: #0b3a15;
+}
+
+.answers-btn.incorrect {
+    background-color: rgb(239, 133, 133);
+    border-color: rgb(235, 106, 106);
+    color: #980101;
+}
+
+.progress-bar {
+    height: 10px;
+    background-color: #eeeeee;
+    border-radius: 5px;
+    overflow:hidden;
+    margin-top: 20px;
+
+}
+
+.progress{
+    height: 100%;
+    background-color: rgb(96, 250, 49);
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+#result-screen h1 {
+    color: red;
+    margin-bottom: 30px;
+}
+
+.result-info {
+    background-color: rgb(196, 145, 145);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 30px;
+
+}
+
+.result-info p {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.result-message {
+    font-size: 1.5rem;
+    color: #f22f2f;
+    font-weight: 600;
+
+}
+
+button{
+    background-color: rgb(255, 190, 190);
+    color: rgb(60, 15, 15);
+    border: none;
+    border-radius: 10px;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: rgb(180, 1, 1);
+}
+
+@media (max-width: 500px){
+
+    .screen{
+        padding: 1rem;
+
+    }
+
+    #start-screen h1 {
+        font-size: 2rem;
+    }
+
+
+}
